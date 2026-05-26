@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Xiyue Shang</title>
+    <meta
+      name="description"
+      content="Personal academic homepage for Xiyue Shang."
+    />
+    <style>
+      :root {
+        color-scheme: light;
+        --bg: #f7f7f4;
+        --text: #202124;
+        --muted: #5f6368;
+        --line: #d8d8d2;
+        --accent: #0b57d0;
+        --panel: #ffffff;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--text);
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        line-height: 1.58;
+      }
+
+      main {
+        width: min(920px, calc(100% - 40px));
+        margin: 0 auto;
+        padding: 56px 0 64px;
+      }
+
+      header {
+        border-bottom: 1px solid var(--line);
+        padding-bottom: 28px;
+      }
+
+      h1 {
+        margin: 0 0 10px;
+        font-size: clamp(2.2rem, 6vw, 4.1rem);
+        line-height: 1;
+        font-weight: 760;
+        letter-spacing: 0;
+      }
+
+      .role {
+        margin: 0;
+        color: var(--muted);
+        font-size: 1.05rem;
+      }
+
+      .links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px 18px;
+        margin-top: 18px;
+      }
+
+      a {
+        color: var(--accent);
+        text-decoration-thickness: 1px;
+        text-underline-offset: 3px;
+      }
+
+      section {
+        padding: 30px 0;
+        border-bottom: 1px solid var(--line);
+      }
+
+      h2 {
+        margin: 0 0 14px;
+        font-size: 1rem;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: var(--muted);
+      }
+
+      p {
+        max-width: 760px;
+        margin: 0 0 14px;
+      }
+
+      ul {
+        max-width: 780px;
+        margin: 0;
+        padding-left: 1.15rem;
+      }
+
+      li + li {
+        margin-top: 8px;
+      }
+
+      .contact {
+        background: var(--panel);
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        padding: 18px 20px;
+        max-width: 760px;
+      }
+
+      .label {
+        color: var(--muted);
+      }
+
+      @media (max-width: 560px) {
+        main {
+          width: min(100% - 28px, 920px);
+          padding-top: 36px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>Xiyue Shang</h1>
+        <p class="role">
+          Master's Student, Fudan University
+        </p>
+        <nav class="links" aria-label="Profile links">
+          <a href="mailto:xyshang25@m.fudan.edu.cn">Email</a>
+        </nav>
+      </header>
+
+      <section>
+        <h2>About</h2>
+        <p>
+          I am a master's student at Fudan University. My research interests
+          include machine learning systems, coding agents, benchmark design,
+          and evaluation methodology.
+        </p>
+      </section>
+
+      <section>
+        <h2>Affiliation</h2>
+        <p>
+          <span class="label">Current affiliation:</span>
+          Fudan University
+        </p>
+        <p>
+          <span class="label">Current role:</span>
+          Master's Student
+        </p>
+      </section>
+
+      <section>
+        <h2>Selected Work</h2>
+        <ul>
+          <li>
+            Add one paper, project, benchmark, thesis, technical report, or
+            public repository here.
+          </li>
+          <li>
+            Add another relevant public artifact here, preferably with a link.
+          </li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Contact</h2>
+        <div class="contact">
+          <p>
+            <span class="label">Email used for OpenReview registration:</span>
+            <a href="mailto:xyshang25@m.fudan.edu.cn">xyshang25@m.fudan.edu.cn</a>
+          </p>
+          <p>
+            <span class="label">Location:</span>
+            Singapore
+          </p>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
